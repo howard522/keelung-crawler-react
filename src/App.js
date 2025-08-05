@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import ZoneButtons from './components/ZoneButtons';
 import SightCards from './components/SightCards';
 
-const zones = ["七堵", "中山", "中正", "仁愛", "安樂", "信義", "暖暖"];
+const zones = ["七堵區", "中山區", "中正區", "仁愛區", "安樂區", "信義區", "暖暖區"];
 const apiBase = "http://localhost:8080/SightAPI?zone=";
 
 function App() {
